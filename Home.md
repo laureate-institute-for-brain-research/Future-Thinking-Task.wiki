@@ -20,5 +20,5 @@ This task utilizes a button box but if you do not have a button box, use the num
  
 
 # Issues
-If there are issues please submit a ticket
+If there are issues please submit a ticket or email jtouthang@libr.net
 
