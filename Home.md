@@ -13,10 +13,10 @@ This repository contains all the necessary Files to run this Task using psychopy
 
 # Buttons
 This task utilizes a button box but if you do not have a button box, use the numbers on the keybard.
-'1' = blue button
-'2' = yellow button
-'3' = green button
-'4' = red button
+- '1' = blue button
+- '2' = yellow button
+- '3' = green button
+- '4' = red button
  
 
 # Issues
