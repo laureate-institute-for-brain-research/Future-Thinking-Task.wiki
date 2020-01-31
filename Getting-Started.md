@@ -1,2 +1,3 @@
 # Getting Started
-Install all necessary files from this [repo](https://github.com/laureate-institute-for-brain-research/simtool_installationfiles.git)
+This task requires psychopy version 1.80.06.
+All the necessary files can be downloaded [here]().
