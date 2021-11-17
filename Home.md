@@ -6,6 +6,7 @@ This repository contains all the necessary Files to run this Task using psychopy
 2) clone the repo `$ git clone https://github.com/laureate-institute-for-brain-research/EFT.git`
 3) Open PsychoPy
 4) Open the `StimTool.py` File
+5) Click Green Button to run.
 5) Enter Subject ID (no spaces), Administrator ID (any letter), Choose 'Free' for Experiment Order. Press OK
 6) Select `Future Thinking Task` for Program. Press Ok to continue
 7) Under Run Number, select a 'RP' for practice Run or 'R1' for the actual run.
